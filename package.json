@@ -1,0 +1,14 @@
+{
+  "name": "full-stack-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node backend/server.js",   
+    "build": "cd frontend && npm run build",  
+    "dev": "cd frontend && npm start"   
+  },
+  "dependencies": {
+    "express": "^4.17.1",  
+    "mysql2": "^2.2.5",
+    "dotenv": "^10.0.0"
+  }
+}
